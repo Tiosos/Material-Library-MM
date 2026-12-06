@@ -61,9 +61,10 @@ Reference source: [`github.com/Tiosos/joineryflow`](https://github.com/Tiosos/jo
 ├── ui-concepts/                     three English concept drafts + decision comparison
 │   ├── COMPARISON.md                three versions, details, pros/cons, decision guidance
 │   └── concept-*.html / .png        editable sources and rendered 1600×1000 drafts
-├── prototype/                       fused A+B clickable prototype + English handbook
+├── prototype/                       fused A+B clickable prototype, handbook and validation plan
 │   ├── index.html                   entry point: Admin / Browse / Suppliers
 │   ├── HANDBOOK.html                full user and handover manual (printable)
+│   ├── VALIDATION-PLAN.md           business-side validation tasks and decision rule
 │   ├── data.js / styles.css / app.js / workflows.js   shared source, design system, logic, approvals
 │   └── *.png                        verification screenshots used by the handbook
 ├── ingest/joineryflow.py            pure snapshot reader and draft builder (step 2)
@@ -91,6 +92,7 @@ A self-contained UI workstream lives alongside the database/API stack. It is a s
 - **Concept drafts** — `ui-concepts/`: three English static designs (A Flagship Workbench, B Material Gallery, C Command Bar) plus [`COMPARISON.md`](ui-concepts/COMPARISON.md) with the full decision record. The chosen direction was **A + B**.
 - **Clickable prototype** — [`prototype/index.html`](prototype/index.html): the fused A+B app with an Admin workspace, a Browse & select end and a Suppliers view sharing one data source. Double-click to open it; no server or dependency installation is needed.
 - **Handbook** — [`prototype/HANDBOOK.html`](prototype/HANDBOOK.html): a full English user and handover guide covering every iteration, workflow, the data dictionary, shortcuts and a screenshot gallery. Use the browser's Print → Save as PDF to export it.
+- **Validation plan** — [`prototype/VALIDATION-PLAN.md`](prototype/VALIDATION-PLAN.md): two user tracks, feedback questions and the decision rule for Browse versus `/ui`.
 
 All prototype changes live in browser memory; a refresh restores the initial data. Edit `prototype/data.js` to change the shared material/supplier pool.
 
