@@ -73,6 +73,7 @@ Reference source: [`github.com/Tiosos/joineryflow`](https://github.com/Tiosos/jo
 ├── docs/t3-progress.md              T3 implementation log and verification
 ├── docs/ui-bulk-edit.md             manual query and bulk edit UI design (steps 1-7)
 ├── docs/ui-create-material.md       adding new materials from the UI: design, all 6 steps implemented
+├── docs/operations-runbook.md       draft operations runbook and worker scheduling plan
 └── proto/                       ★ runnable prototype (zero dependencies, to validate the search feel)
     ├── build_db.py             generate the sample library (100 rows, real brands and field structure)
     ├── search.py               tiered graceful-degradation search implementation
